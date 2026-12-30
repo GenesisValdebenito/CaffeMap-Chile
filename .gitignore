@@ -137,3 +137,13 @@ dist
 # Vite logs files
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
+
+# CaffeMap monorepo / Expo / Vercel
+.turbo/
+.expo/
+.expo-export*/
+.vercel/
+next-env.d.ts
+expo-env.d.ts
+apps/mobile/ios/
+apps/mobile/android/

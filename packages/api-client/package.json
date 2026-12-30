@@ -1,0 +1,10 @@
+{
+  "name": "@caffemap/api-client",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": { ".": "./src/index.ts" },
+  "scripts": { "typecheck": "tsc --noEmit", "test": "node --test src/*.test.ts" },
+  "dependencies": { "@caffemap/types": "workspace:*", "@caffemap/validation": "workspace:*" },
+  "devDependencies": { "@types/node": "^24.0.0", "typescript": "6.0.3" }
+}

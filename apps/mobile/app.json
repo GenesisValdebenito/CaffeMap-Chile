@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "CaffeMap Chile",
+    "slug": "caffemap-chile",
+    "version": "0.1.0",
+    "scheme": "caffemap",
+    "orientation": "default",
+    "userInterfaceStyle": "automatic",
+    "plugins": ["expo-router"]
+  }
+}

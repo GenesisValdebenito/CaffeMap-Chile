@@ -4,7 +4,7 @@
 
 CaffeMap Chile es un proyecto de aplicación móvil y plataforma web para descubrir cafeterías de Chile según el propósito de cada visita, guardar lugares y experiencias, planificar encuentros y formar una comunidad cafetera.
 
-> Estado: diseño y planificación · La implementación, integraciones y publicación todavía están pendientes. Las maquetas utilizan datos ilustrativos.
+> Estado: 0.1 Fundamentos · Monorepo inicial y API de salud implementados. MongoDB, autenticación, mapa, SQLite y producción siguen pendientes. Las pantallas iniciales solo son marcadores técnicos; las maquetas contienen datos ilustrativos.
 
 ## Experiencia de producto
 
@@ -78,9 +78,9 @@ CaffeMap/
 
 ## Desarrollo local
 
-La estructura y los scripts siguientes son un objetivo de la inicialización, no comandos disponibles mientras el repositorio no tenga código:
+El monorepo inicial utiliza Node.js 24.24.0, pnpm 11.25.0, Next.js 16.5.3, Expo SDK 58 y TypeScript 6.0.3. Instala las versiones indicadas en el repositorio y ejecuta:
 
-1. Instalar Git, una versión LTS de Node.js compatible con el stack, pnpm y las herramientas de Expo.
+1. Instalar Git, Node.js 24.24.0 (o la versión compatible indicada en `.node-version`), pnpm 11.25.0 y las herramientas de Expo.
 2. Clonar el repositorio real de GitHub.
 3. Configurar los archivos de entorno de cada aplicación a partir de sus ejemplos.
 4. Instalar dependencias y ejecutar las aplicaciones.
@@ -88,14 +88,17 @@ La estructura y los scripts siguientes son un objetivo de la inicialización, no
 ```bash
 git clone https://github.com/GenesisValdebenito/CaffeMap-Chile.git
 cd CaffeMap-Chile
-pnpm install
-pnpm dev
+pnpm install --frozen-lockfile
+pnpm dev:web       # Next.js: http://localhost:3000
+pnpm dev:mobile    # Expo: Metro en el puerto 8081
+# En otra terminal, controles de calidad:
 pnpm lint
 pnpm typecheck
 pnpm test
+pnpm build
 ```
 
-No ejecutar migraciones ni escribir datos en producción desde desarrollo. Para MongoDB se definirá el mecanismo de evolución de esquemas y creación de índices según la versión de Prisma elegida.
+La API de salud responde en `/api/v1/health`. Para un dispositivo físico, usar la IP LAN de la máquina en `apps/mobile/.env.local` cuando sea necesario. No ejecutar migraciones ni escribir datos en producción desde desarrollo. Para MongoDB se definirá el mecanismo de evolución de esquemas y creación de índices según la versión de Prisma elegida.
 
 ## Variables de entorno previstas
 
@@ -134,10 +137,10 @@ El README es la entrada al proyecto y los issues de GitHub registran el alcance,
 
 Nombre de producto: **CaffeMap Chile**. Lema: **Encuentra tu lugar, quédate por el café.**
 
-La marca, ilustraciones, recursos y código requieren una política de uso y licencias definida por la titular del proyecto antes de publicar o redistribuir. No se declara una licencia de software libre sin aprobación. Mantener atribuciones y licencias de terceros.
+El repositorio conserva su archivo `LICENSE` MIT preexistente, sin modificaciones. Las condiciones de uso y redistribución de la marca y los recursos gráficos deberán definirse con su titular; mantener atribuciones y licencias de terceros.
 
 ## Privacidad y seguridad
 
 Acceso de invitado, permisos solicitados al usar cada función, perfil privado cuando corresponda, autorización en servidor, minimización de datos, exportación y eliminación de cuenta. Las normas, políticas y tratamiento de menores deben revisarse antes de una publicación real.
 
-**No hay servicios en producción ni despliegues verificados en este documento.**
+**Validación inicial:** instalación con lockfile, lint, typecheck, tres pruebas unitarias, compilación de Next.js, respuesta HTTP de salud local y exportación de bundles Expo para Android e iOS. Aún no se han probado dispositivos físicos ni se han desplegado servicios en producción.
