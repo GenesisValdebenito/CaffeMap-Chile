@@ -1,0 +1,31 @@
+name: Nueva funcionalidad
+description: Historia de usuario o funcionalidad de CaffeMap.
+title: "[Feature] "
+labels: ["type:feature"]
+body:
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objetivo
+      description: Como usuario, quiero... para...
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Alcance y diseño
+      description: Pantallas, estados, reglas y qué queda fuera.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Criterios de aceptación
+      placeholder: "- [ ] Comportamiento esperado"
+    validations:
+      required: true
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencias y evidencia de QA
+      description: Issues relacionados, pruebas y capturas.

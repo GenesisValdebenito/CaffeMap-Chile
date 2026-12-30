@@ -1,0 +1,35 @@
+name: Reportar error
+description: Problema reproducible en CaffeMap.
+title: "[Bug] "
+labels: ["type:bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Descripción del problema
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Plataforma
+      options: [Android, iOS, Web, API, Otra]
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Pasos para reproducir
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Resultado actual y esperado
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidencia y entorno
+      description: Versión, dispositivo, red y capturas sin datos privados.

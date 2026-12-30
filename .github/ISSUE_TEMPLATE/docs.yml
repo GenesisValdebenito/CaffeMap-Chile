@@ -1,0 +1,17 @@
+name: Documentación
+description: Actualizar Wiki, README, contratos o decisiones.
+title: "[Docs] "
+labels: ["type:docs"]
+body:
+  - type: textarea
+    id: target
+    attributes:
+      label: Documento y cambio necesario
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Criterios y fuente de referencia
+    validations:
+      required: true

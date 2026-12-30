@@ -1,0 +1,23 @@
+name: Tarea técnica
+description: Arquitectura, datos, infraestructura, pruebas o refactor.
+title: "[Tech] "
+labels: ["type:tech"]
+body:
+  - type: textarea
+    id: purpose
+    attributes:
+      label: Contexto y objetivo técnico
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Alcance, dependencias y riesgos
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Criterios de aceptación y pruebas
+    validations:
+      required: true

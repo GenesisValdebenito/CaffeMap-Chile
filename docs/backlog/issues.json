@@ -1,0 +1,808 @@
+[
+  {
+    "id": "CM-001",
+    "title": "[CM-001] Inicializar monorepo TypeScript con Next.js y Expo",
+    "milestone": "0.1 Fundamentos",
+    "stage": 0,
+    "labels": [
+      "type:tech",
+      "priority:P0",
+      "area:infra",
+      "area:web",
+      "area:mobile"
+    ],
+    "dependencies": [],
+    "body": "## Objetivo\nCrear estructura pnpm/Turborepo y apps base.\n\n## Alcance\nInicializar monorepo TypeScript con Next.js y Expo. Implementar conforme a la Wiki y el manual de marca cuando corresponda.\n\n## Criterios de aceptación\n- [ ] Instalación reproducible con lockfile.\n- [ ] Web y app móvil inician localmente.\n- [ ] Scripts dev, lint, typecheck y build documentados.\n\n## Dependencias\nNinguna definida.\n\n## Evidencia y QA\n- [ ] Adjuntar pruebas pertinentes y captura real si aplica UI.\n- [ ] Actualizar documentación y enlazar PR.\n\n> Referencia interna: CM-001. Los IDs CM no son números de issue de GitHub.\n"
+  },
+  {
+    "id": "CM-002",
+    "title": "[CM-002] Configurar GitHub, reglas de rama y CI",
+    "milestone": "0.1 Fundamentos",
+    "stage": 0,
+    "labels": [
+      "type:tech",
+      "priority:P0",
+      "area:infra",
+      "area:qa"
+    ],
+    "dependencies": [
+      "CM-001"
+    ],
+    "body": "## Objetivo\nPreparar trabajo seguro y verificable.\n\n## Alcance\nConfigurar GitHub, reglas de rama y CI. Implementar conforme a la Wiki y el manual de marca cuando corresponda.\n\n## Criterios de aceptación\n- [ ] Plantillas activas y main protegida si el plan lo permite.\n- [ ] CI ejecuta lint, typecheck y pruebas mínimas.\n- [ ] PR enlazado a issue y revisión documentada.\n\n## Dependencias\nCM-001\n\n## Evidencia y QA\n- [ ] Adjuntar pruebas pertinentes y captura real si aplica UI.\n- [ ] Actualizar documentación y enlazar PR.\n\n> Referencia interna: CM-002. Los IDs CM no son números de issue de GitHub.\n"
+  },
+  {
+    "id": "CM-003",
+    "title": "[CM-003] Integrar recursos de marca y design tokens",
+    "milestone": "0.1 Fundamentos",
+    "stage": 0,
+    "labels": [
+      "type:feature",
+      "priority:P1",
+      "area:design",
+      "area:web",
+      "area:mobile"
+    ],
+    "dependencies": [
+      "CM-001"
+    ],
+    "body": "## Objetivo\nAdaptar el sistema visual aprobado sin modificar identidad.\n\n## Alcance\nIntegrar recursos de marca y design tokens. Implementar conforme a la Wiki y el manual de marca cuando corresponda.\n\n## Criterios de aceptación\n- [ ] Logo, Bean, paleta, tipografía e iconos reutilizables.\n- [ ] Claros y oscuros definidos.\n- [ ] Se conservan licencias y recursos originales.\n\n## Dependencias\nCM-001\n\n## Evidencia y QA\n- [ ] Adjuntar pruebas pertinentes y captura real si aplica UI.\n- [ ] Actualizar documentación y enlazar PR.\n\n> Referencia interna: CM-003. Los IDs CM no son números de issue de GitHub.\n"
+  },
+  {
+    "id": "CM-004",
+    "title": "[CM-004] Evaluar y confirmar proveedores externos",
+    "milestone": "0.1 Fundamentos",
+    "stage": 0,
+    "labels": [
+      "type:tech",
+      "priority:P0",
+      "area:infra",
+      "area:security"
+    ],
+    "dependencies": [
+      "CM-001"
+    ],
+    "body": "## Objetivo\nComparar compatibilidad y costos de auth, mapas, multimedia y observabilidad.\n\n## Alcance\nEvaluar y confirmar proveedores externos. Implementar conforme a la Wiki y el manual de marca cuando corresponda.\n\n## Criterios de aceptación\n- [ ] Prueba de concepto Expo/Next.js de cada proveedor prioritario.\n- [ ] Cobertura Chile y condiciones de uso revisadas.\n- [ ] Decisiones y límites registrados sin comprometer pagos.\n\n## Dependencias\nCM-001\n\n## Evidencia y QA\n- [ ] Adjuntar pruebas pertinentes y captura real si aplica UI.\n- [ ] Actualizar documentación y enlazar PR.\n\n> Referencia interna: CM-004. Los IDs CM no son números de issue de GitHub.\n"
+  },
+  {
+    "id": "CM-005",
+    "title": "[CM-005] Configurar MongoDB Atlas, Prisma e índices base",
+    "milestone": "0.1 Fundamentos",
+    "stage": 0,
+    "labels": [
+      "type:tech",
+      "priority:P0",
+      "area:data",
+      "area:api"
+    ],
+    "dependencies": [
+      "CM-001"
+    ],
+    "body": "## Objetivo\nPreparar persistencia central separada por entorno.\n\n## Alcance\nConfigurar MongoDB Atlas, Prisma e índices base. Implementar conforme a la Wiki y el manual de marca cuando corresponda.\n\n## Criterios de aceptación\n- [ ] Conexión de desarrollo verificada y secretos fuera de Git.\n- [ ] Modelos iniciales y estrategia de esquema documentados.\n- [ ] Índices útiles y prueba geoespacial con datos ficticios.\n\n## Dependencias\nCM-001\n\n## Evidencia y QA\n- [ ] Adjuntar pruebas pertinentes y captura real si aplica UI.\n- [ ] Actualizar documentación y enlazar PR.\n\n> Referencia interna: CM-005. Los IDs CM no son números de issue de GitHub.\n"
+  },
+  {
+    "id": "CM-006",
+    "title": "[CM-006] Crear API v1, contratos compartidos y manejo de errores",
+    "milestone": "0.1 Fundamentos",
+    "stage": 0,
+    "labels": [
+      "type:tech",
+      "priority:P0",
+      "area:api",
+      "area:data"
+    ],
+    "dependencies": [
+      "CM-001",
+      "CM-005"
+    ],
+    "body": "## Objetivo\nEstablecer base HTTP y módulos de dominio.\n\n## Alcance\nCrear API v1, contratos compartidos y manejo de errores. Implementar conforme a la Wiki y el manual de marca cuando corresponda.\n\n## Criterios de aceptación\n- [ ] Health endpoint y cliente HTTP funcionales.\n- [ ] Zod, respuesta de error y límites establecidos.\n- [ ] Contratos iniciales documentados y probados.\n\n## Dependencias\nCM-001, CM-005\n\n## Evidencia y QA\n- [ ] Adjuntar pruebas pertinentes y captura real si aplica UI.\n- [ ] Actualizar documentación y enlazar PR.\n\n> Referencia interna: CM-006. Los IDs CM no son números de issue de GitHub.\n"
+  },
+  {
+    "id": "CM-007",
+    "title": "[CM-007] Preparar entornos de prueba en Vercel y Expo",
+    "milestone": "0.1 Fundamentos",
+    "stage": 0,
+    "labels": [
+      "type:tech",
+      "priority:P1",
+      "area:infra",
+      "area:web",
+      "area:mobile"
+    ],
+    "dependencies": [
+      "CM-001",
+      "CM-004",
+      "CM-005",
+      "CM-006"
+    ],
+    "body": "## Objetivo\nValidar despliegue de web/API y build móvil de desarrollo.\n\n## Alcance\nPreparar entornos de prueba en Vercel y Expo. Implementar conforme a la Wiki y el manual de marca cuando corresponda.\n\n## Criterios de aceptación\n- [ ] Preview usa datos aislados y ningún secreto público.\n- [ ] Build móvil de prueba abre la app.\n- [ ] No se publica producción sin autorización.\n\n## Dependencias\nCM-001, CM-004, CM-005, CM-006\n\n## Evidencia y QA\n- [ ] Adjuntar pruebas pertinentes y captura real si aplica UI.\n- [ ] Actualizar documentación y enlazar PR.\n\n> Referencia interna: CM-007. Los IDs CM no son números de issue de GitHub.\n"
+  },
+  {
+    "id": "CM-008",
+    "title": "[CM-008] Definir controles de privacidad, roles y plan QA",
+    "milestone": "0.1 Fundamentos",
+    "stage": 0,
+    "labels": [
+      "type:docs",
+      "priority:P0",
+      "area:security",
+      "area:qa"
+    ],
+    "dependencies": [
+      "CM-004",
+      "CM-006"
+    ],
+    "body": "## Objetivo\nCrear condiciones mínimas de seguridad y pruebas.\n\n## Alcance\nDefinir controles de privacidad, roles y plan QA. Implementar conforme a la Wiki y el manual de marca cuando corresponda.\n\n## Criterios de aceptación\n- [ ] Matriz permisos por rol y casos negativos documentados.\n- [ ] Plan de datos ficticios y prueba de menores.\n- [ ] Checklist de seguridad y revisión legal previo a publicación.\n\n## Dependencias\nCM-004, CM-006\n\n## Evidencia y QA\n- [ ] Adjuntar pruebas pertinentes y captura real si aplica UI.\n- [ ] Actualizar documentación y enlazar PR.\n\n> Referencia interna: CM-008. Los IDs CM no son números de issue de GitHub.\n"
+  },
+  {
+    "id": "CM-009",
+    "title": "[CM-009] Implementar bienvenida e inicio de invitado",
+    "milestone": "1.0 Descubre",
+    "stage": 1,
+    "labels": [
+      "type:feature",
+      "priority:P1",
+      "area:mobile",
+      "area:web",
+      "area:design"
+    ],
+    "dependencies": [
+      "CM-003",
+      "CM-006"
+    ],
+    "body": "## Objetivo\nPermitir descubrir sin obligar registro.\n\n## Alcance\nImplementar bienvenida e inicio de invitado. Implementar conforme a la Wiki y el manual de marca cuando corresponda.\n\n## Criterios de aceptación\n- [ ] Bienvenida e inicio siguen el manual.\n- [ ] Invitado navega contenido público.\n- [ ] Errores, carga y offline tienen estado visible.\n\n## Dependencias\nCM-003, CM-006\n\n## Evidencia y QA\n- [ ] Adjuntar pruebas pertinentes y captura real si aplica UI.\n- [ ] Actualizar documentación y enlazar PR.\n\n> Referencia interna: CM-009. Los IDs CM no son números de issue de GitHub.\n"
+  },
+  {
+    "id": "CM-010",
+    "title": "[CM-010] Implementar Google OAuth y sesiones seguras",
+    "milestone": "1.0 Descubre",
+    "stage": 1,
+    "labels": [
+      "type:feature",
+      "priority:P0",
+      "area:api",
+      "area:mobile",
+      "area:web",
+      "area:security"
+    ],
+    "dependencies": [
+      "CM-004",
+      "CM-006",
+      "CM-008"
+    ],
+    "body": "## Objetivo\nAutenticar usuarios mediante proveedor aprobado.\n\n## Alcance\nImplementar Google OAuth y sesiones seguras. Implementar conforme a la Wiki y el manual de marca cuando corresponda.\n\n## Criterios de aceptación\n- [ ] Login y logout funcionan web/móvil.\n- [ ] API verifica sesión y acceso por recurso.\n- [ ] No exponer tokens; sesión vencida recibe respuesta clara.\n\n## Dependencias\nCM-004, CM-006, CM-008\n\n## Evidencia y QA\n- [ ] Adjuntar pruebas pertinentes y captura real si aplica UI.\n- [ ] Actualizar documentación y enlazar PR.\n\n> Referencia interna: CM-010. Los IDs CM no son números de issue de GitHub.\n"
+  },
+  {
+    "id": "CM-011",
+    "title": "[CM-011] Crear catálogo inicial y fichas de cafeterías",
+    "milestone": "1.0 Descubre",
+    "stage": 1,
+    "labels": [
+      "type:feature",
+      "priority:P1",
+      "area:data",
+      "area:api",
+      "area:mobile",
+      "area:web"
+    ],
+    "dependencies": [
+      "CM-005",
+      "CM-006",
+      "CM-009"
+    ],
+    "body": "## Objetivo\nMostrar información de cafeterías y servicios.\n\n## Alcance\nCrear catálogo inicial y fichas de cafeterías. Implementar conforme a la Wiki y el manual de marca cuando corresponda.\n\n## Criterios de aceptación\n- [ ] Ficha contiene dirección, horario, atributos y fuentes disponibles.\n- [ ] Datos ficticios identificados en prueba.\n- [ ] No mostrar fichas pendientes como verificadas.\n\n## Dependencias\nCM-005, CM-006, CM-009\n\n## Evidencia y QA\n- [ ] Adjuntar pruebas pertinentes y captura real si aplica UI.\n- [ ] Actualizar documentación y enlazar PR.\n\n> Referencia interna: CM-011. Los IDs CM no son números de issue de GitHub.\n"
+  },
+  {
+    "id": "CM-012",
+    "title": "[CM-012] Integrar mapa, GPS y ubicación manual",
+    "milestone": "1.0 Descubre",
+    "stage": 1,
+    "labels": [
+      "type:feature",
+      "priority:P1",
+      "area:mobile",
+      "area:web",
+      "area:api"
+    ],
+    "dependencies": [
+      "CM-004",
+      "CM-011"
+    ],
+    "body": "## Objetivo\nDescubrir cafeterías georreferenciadas.\n\n## Alcance\nIntegrar mapa, GPS y ubicación manual. Implementar conforme a la Wiki y el manual de marca cuando corresponda.\n\n## Criterios de aceptación\n- [ ] Pins y selección de ficha funcionan.\n- [ ] Denegar GPS permite búsqueda manual.\n- [ ] Atribución y permisos de proveedor correctos.\n\n## Dependencias\nCM-004, CM-011\n\n## Evidencia y QA\n- [ ] Adjuntar pruebas pertinentes y captura real si aplica UI.\n- [ ] Actualizar documentación y enlazar PR.\n\n> Referencia interna: CM-012. Los IDs CM no son números de issue de GitHub.\n"
+  },
+  {
+    "id": "CM-013",
+    "title": "[CM-013] Implementar búsqueda y filtros geoespaciales",
+    "milestone": "1.0 Descubre",
+    "stage": 1,
+    "labels": [
+      "type:feature",
+      "priority:P1",
+      "area:api",
+      "area:data",
+      "area:mobile",
+      "area:web"
+    ],
+    "dependencies": [
+      "CM-011",
+      "CM-012"
+    ],
+    "body": "## Objetivo\nFiltrar por comuna, cercanía y servicios.\n\n## Alcance\nImplementar búsqueda y filtros geoespaciales. Implementar conforme a la Wiki y el manual de marca cuando corresponda.\n\n## Criterios de aceptación\n- [ ] Búsqueda combinable y paginada.\n- [ ] Radio y coordenadas validados.\n- [ ] Sin resultados y errores tienen feedback.\n\n## Dependencias\nCM-011, CM-012\n\n## Evidencia y QA\n- [ ] Adjuntar pruebas pertinentes y captura real si aplica UI.\n- [ ] Actualizar documentación y enlazar PR.\n\n> Referencia interna: CM-013. Los IDs CM no son números de issue de GitHub.\n"
+  },
+  {
+    "id": "CM-014",
+    "title": "[CM-014] Implementar cómo llegar y opciones de ruta",
+    "milestone": "1.0 Descubre",
+    "stage": 1,
+    "labels": [
+      "type:feature",
+      "priority:P1",
+      "area:mobile",
+      "area:web",
+      "area:api"
+    ],
+    "dependencies": [
+      "CM-004",
+      "CM-012"
+    ],
+    "body": "## Objetivo\nConsultar rutas de proveedor aprobado.\n\n## Alcance\nImplementar cómo llegar y opciones de ruta. Implementar conforme a la Wiki y el manual de marca cuando corresponda.\n\n## Criterios de aceptación\n- [ ] Origen manual o autorizado.\n- [ ] Tiempo y distancia provienen del servicio y muestran limitaciones.\n- [ ] Alternativas no disponibles no se inventan.\n\n## Dependencias\nCM-004, CM-012\n\n## Evidencia y QA\n- [ ] Adjuntar pruebas pertinentes y captura real si aplica UI.\n- [ ] Actualizar documentación y enlazar PR.\n\n> Referencia interna: CM-014. Los IDs CM no son números de issue de GitHub.\n"
+  },
+  {
+    "id": "CM-015",
+    "title": "[CM-015] Implementar preferencias, tema oscuro y accesibilidad base",
+    "milestone": "1.0 Descubre",
+    "stage": 1,
+    "labels": [
+      "type:feature",
+      "priority:P1",
+      "area:design",
+      "area:mobile",
+      "area:web"
+    ],
+    "dependencies": [
+      "CM-003",
+      "CM-009",
+      "CM-010"
+    ],
+    "body": "## Objetivo\nConfigurar preferencias voluntarias e interfaz accesible.\n\n## Alcance\nImplementar preferencias, tema oscuro y accesibilidad base. Implementar conforme a la Wiki y el manual de marca cuando corresponda.\n\n## Criterios de aceptación\n- [ ] Modo claro/oscuro funciona.\n- [ ] Preferencias desactivables y editables.\n- [ ] Mapa tiene alternativa textual y controles etiquetados.\n\n## Dependencias\nCM-003, CM-009, CM-010\n\n## Evidencia y QA\n- [ ] Adjuntar pruebas pertinentes y captura real si aplica UI.\n- [ ] Actualizar documentación y enlazar PR.\n\n> Referencia interna: CM-015. Los IDs CM no son números de issue de GitHub.\n"
+  },
+  {
+    "id": "CM-016",
+    "title": "[CM-016] Preparar PWA instalable y privacidad base",
+    "milestone": "1.0 Descubre",
+    "stage": 1,
+    "labels": [
+      "type:feature",
+      "priority:P1",
+      "area:web",
+      "area:security"
+    ],
+    "dependencies": [
+      "CM-007",
+      "CM-008",
+      "CM-009",
+      "CM-010"
+    ],
+    "body": "## Objetivo\nMantener la versión web instalable como complemento.\n\n## Alcance\nPreparar PWA instalable y privacidad base. Implementar conforme a la Wiki y el manual de marca cuando corresponda.\n\n## Criterios de aceptación\n- [ ] Manifest HTTPS y experiencia de instalación probados.\n- [ ] Service worker conserva solo recursos permitidos.\n- [ ] Políticas y revisión pendiente visibles, sin afirmar cumplimiento.\n\n## Dependencias\nCM-007, CM-008, CM-009, CM-010\n\n## Evidencia y QA\n- [ ] Adjuntar pruebas pertinentes y captura real si aplica UI.\n- [ ] Actualizar documentación y enlazar PR.\n\n> Referencia interna: CM-016. Los IDs CM no son números de issue de GitHub.\n"
+  },
+  {
+    "id": "CM-017",
+    "title": "[CM-017] Validar flujo de descubrimiento end-to-end",
+    "milestone": "1.0 Descubre",
+    "stage": 1,
+    "labels": [
+      "type:tech",
+      "priority:P0",
+      "area:qa",
+      "area:mobile",
+      "area:web"
+    ],
+    "dependencies": [
+      "CM-011",
+      "CM-012",
+      "CM-013",
+      "CM-014",
+      "CM-015",
+      "CM-016"
+    ],
+    "body": "## Objetivo\nProbar salida de 1.0.\n\n## Alcance\nValidar flujo de descubrimiento end-to-end. Implementar conforme a la Wiki y el manual de marca cuando corresponda.\n\n## Criterios de aceptación\n- [ ] Invitado busca, abre ficha y consulta ruta.\n- [ ] Pruebas de ubicación denegada, errores y accesibilidad.\n- [ ] Evidencia real de móvil y web guardada.\n\n## Dependencias\nCM-011, CM-012, CM-013, CM-014, CM-015, CM-016\n\n## Evidencia y QA\n- [ ] Adjuntar pruebas pertinentes y captura real si aplica UI.\n- [ ] Actualizar documentación y enlazar PR.\n\n> Referencia interna: CM-017. Los IDs CM no son números de issue de GitHub.\n"
+  },
+  {
+    "id": "CM-018",
+    "title": "[CM-018] Implementar listas y favoritos privados",
+    "milestone": "2.0 Tu mundo",
+    "stage": 2,
+    "labels": [
+      "type:feature",
+      "priority:P1",
+      "area:api",
+      "area:data",
+      "area:mobile",
+      "area:web"
+    ],
+    "dependencies": [
+      "CM-010",
+      "CM-011"
+    ],
+    "body": "## Objetivo\nGuardar cafeterías con control de visibilidad.\n\n## Alcance\nImplementar listas y favoritos privados. Implementar conforme a la Wiki y el manual de marca cuando corresponda.\n\n## Criterios de aceptación\n- [ ] Crear, editar y eliminar listas.\n- [ ] Evitar repetición de favoritos.\n- [ ] Usuario no accede listas privadas ajenas.\n\n## Dependencias\nCM-010, CM-011\n\n## Evidencia y QA\n- [ ] Adjuntar pruebas pertinentes y captura real si aplica UI.\n- [ ] Actualizar documentación y enlazar PR.\n\n> Referencia interna: CM-018. Los IDs CM no son números de issue de GitHub.\n"
+  },
+  {
+    "id": "CM-019",
+    "title": "[CM-019] Crear persistencia móvil SQLite y migraciones",
+    "milestone": "2.0 Tu mundo",
+    "stage": 2,
+    "labels": [
+      "type:tech",
+      "priority:P0",
+      "area:mobile",
+      "area:data"
+    ],
+    "dependencies": [
+      "CM-001",
+      "CM-010",
+      "CM-018"
+    ],
+    "body": "## Objetivo\nDefinir base local y caché aislada por cuenta.\n\n## Alcance\nCrear persistencia móvil SQLite y migraciones. Implementar conforme a la Wiki y el manual de marca cuando corresponda.\n\n## Criterios de aceptación\n- [ ] Datos sobreviven reinicio.\n- [ ] Migraciones locales con versión probadas.\n- [ ] Cambio/cierre de cuenta aísla o limpia datos según política.\n\n## Dependencias\nCM-001, CM-010, CM-018\n\n## Evidencia y QA\n- [ ] Adjuntar pruebas pertinentes y captura real si aplica UI.\n- [ ] Actualizar documentación y enlazar PR.\n\n> Referencia interna: CM-019. Los IDs CM no son números de issue de GitHub.\n"
+  },
+  {
+    "id": "CM-020",
+    "title": "[CM-020] Implementar sincronización offline idempotente",
+    "milestone": "2.0 Tu mundo",
+    "stage": 2,
+    "labels": [
+      "type:tech",
+      "priority:P0",
+      "area:mobile",
+      "area:api",
+      "area:data"
+    ],
+    "dependencies": [
+      "CM-019",
+      "CM-006"
+    ],
+    "body": "## Objetivo\nCrear outbox, push/pull y resolución de conflictos.\n\n## Alcance\nImplementar sincronización offline idempotente. Implementar conforme a la Wiki y el manual de marca cuando corresponda.\n\n## Criterios de aceptación\n- [ ] OperationId estable evita duplicados.\n- [ ] Reintentos y cursores funcionan.\n- [ ] Conflicto, sesión vencida y rechazo mantienen estado comprensible.\n\n## Dependencias\nCM-019, CM-006\n\n## Evidencia y QA\n- [ ] Adjuntar pruebas pertinentes y captura real si aplica UI.\n- [ ] Actualizar documentación y enlazar PR.\n\n> Referencia interna: CM-020. Los IDs CM no son números de issue de GitHub.\n"
+  },
+  {
+    "id": "CM-021",
+    "title": "[CM-021] Crear visitas y diario cafetero con recuerdos y stickers",
+    "milestone": "2.0 Tu mundo",
+    "stage": 2,
+    "labels": [
+      "type:feature",
+      "priority:P1",
+      "area:mobile",
+      "area:web",
+      "area:api"
+    ],
+    "dependencies": [
+      "CM-018",
+      "CM-019",
+      "CM-020"
+    ],
+    "body": "## Objetivo\nRegistrar experiencias personales.\n\n## Alcance\nCrear visitas y diario cafetero con recuerdos y stickers. Implementar conforme a la Wiki y el manual de marca cuando corresponda.\n\n## Criterios de aceptación\n- [ ] Crear editar y eliminar visita/nota.\n- [ ] Sticker y fecha visibles en diario/calendario.\n- [ ] Modo avión conserva cambios y sincroniza una sola vez.\n\n## Dependencias\nCM-018, CM-019, CM-020\n\n## Evidencia y QA\n- [ ] Adjuntar pruebas pertinentes y captura real si aplica UI.\n- [ ] Actualizar documentación y enlazar PR.\n\n> Referencia interna: CM-021. Los IDs CM no son números de issue de GitHub.\n"
+  },
+  {
+    "id": "CM-022",
+    "title": "[CM-022] Implementar carga de fotos y almacenamiento multimedia",
+    "milestone": "2.0 Tu mundo",
+    "stage": 2,
+    "labels": [
+      "type:feature",
+      "priority:P1",
+      "area:mobile",
+      "area:web",
+      "area:api",
+      "area:security"
+    ],
+    "dependencies": [
+      "CM-004",
+      "CM-010",
+      "CM-011",
+      "CM-020"
+    ],
+    "body": "## Objetivo\nGuardar fotos con controles y estado de carga.\n\n## Alcance\nImplementar carga de fotos y almacenamiento multimedia. Implementar conforme a la Wiki y el manual de marca cuando corresponda.\n\n## Criterios de aceptación\n- [ ] Tamaño y tipo validados; metadatos sensibles retirados según política.\n- [ ] Cargas fallidas se reintentan sin duplicados.\n- [ ] Visibilidad y moderación respetadas.\n\n## Dependencias\nCM-004, CM-010, CM-011, CM-020\n\n## Evidencia y QA\n- [ ] Adjuntar pruebas pertinentes y captura real si aplica UI.\n- [ ] Actualizar documentación y enlazar PR.\n\n> Referencia interna: CM-022. Los IDs CM no son números de issue de GitHub.\n"
+  },
+  {
+    "id": "CM-023",
+    "title": "[CM-023] Implementar reseñas, reportes de ambiente y aportes",
+    "milestone": "2.0 Tu mundo",
+    "stage": 2,
+    "labels": [
+      "type:feature",
+      "priority:P1",
+      "area:api",
+      "area:mobile",
+      "area:web",
+      "area:data"
+    ],
+    "dependencies": [
+      "CM-011",
+      "CM-010",
+      "CM-020",
+      "CM-022"
+    ],
+    "body": "## Objetivo\nPermitir contribuciones con fuente y vigencia.\n\n## Alcance\nImplementar reseñas, reportes de ambiente y aportes. Implementar conforme a la Wiki y el manual de marca cuando corresponda.\n\n## Criterios de aceptación\n- [ ] Evaluación y reportes validados.\n- [ ] Borradores offline quedan pendientes.\n- [ ] Aportes no visibles hasta cumplir reglas de publicación.\n\n## Dependencias\nCM-011, CM-010, CM-020, CM-022\n\n## Evidencia y QA\n- [ ] Adjuntar pruebas pertinentes y captura real si aplica UI.\n- [ ] Actualizar documentación y enlazar PR.\n\n> Referencia interna: CM-023. Los IDs CM no son números de issue de GitHub.\n"
+  },
+  {
+    "id": "CM-024",
+    "title": "[CM-024] Crear perfil y editor de avatar",
+    "milestone": "2.0 Tu mundo",
+    "stage": 2,
+    "labels": [
+      "type:feature",
+      "priority:P1",
+      "area:design",
+      "area:mobile",
+      "area:web",
+      "area:api"
+    ],
+    "dependencies": [
+      "CM-003",
+      "CM-010"
+    ],
+    "body": "## Objetivo\nPersonalizar identidad cafetera.\n\n## Alcance\nCrear perfil y editor de avatar. Implementar conforme a la Wiki y el manual de marca cuando corresponda.\n\n## Criterios de aceptación\n- [ ] Capas y accesorios aprobados funcionan.\n- [ ] Visibilidad configurable y privada donde corresponda.\n- [ ] Modo oscuro y accesibilidad probados.\n\n## Dependencias\nCM-003, CM-010\n\n## Evidencia y QA\n- [ ] Adjuntar pruebas pertinentes y captura real si aplica UI.\n- [ ] Actualizar documentación y enlazar PR.\n\n> Referencia interna: CM-024. Los IDs CM no son números de issue de GitHub.\n"
+  },
+  {
+    "id": "CM-025",
+    "title": "[CM-025] Implementar moderación y reportes de contenido",
+    "milestone": "2.0 Tu mundo",
+    "stage": 2,
+    "labels": [
+      "type:feature",
+      "priority:P0",
+      "area:api",
+      "area:web",
+      "area:security"
+    ],
+    "dependencies": [
+      "CM-008",
+      "CM-023"
+    ],
+    "body": "## Objetivo\nRevisar aportes y denuncias con trazabilidad.\n\n## Alcance\nImplementar moderación y reportes de contenido. Implementar conforme a la Wiki y el manual de marca cuando corresponda.\n\n## Criterios de aceptación\n- [ ] Moderador autorizado puede aprobar/rechazar.\n- [ ] Usuario normal no puede moderar.\n- [ ] Historial y notificación de decisiones sin datos sensibles.\n\n## Dependencias\nCM-008, CM-023\n\n## Evidencia y QA\n- [ ] Adjuntar pruebas pertinentes y captura real si aplica UI.\n- [ ] Actualizar documentación y enlazar PR.\n\n> Referencia interna: CM-025. Los IDs CM no son números de issue de GitHub.\n"
+  },
+  {
+    "id": "CM-026",
+    "title": "[CM-026] Implementar gestión y eliminación/exportación de cuenta",
+    "milestone": "2.0 Tu mundo",
+    "stage": 2,
+    "labels": [
+      "type:feature",
+      "priority:P0",
+      "area:security",
+      "area:api",
+      "area:mobile",
+      "area:web"
+    ],
+    "dependencies": [
+      "CM-008",
+      "CM-010",
+      "CM-019",
+      "CM-024"
+    ],
+    "body": "## Objetivo\nDar control de datos al usuario.\n\n## Alcance\nImplementar gestión y eliminación/exportación de cuenta. Implementar conforme a la Wiki y el manual de marca cuando corresponda.\n\n## Criterios de aceptación\n- [ ] Reautenticación en acción sensible.\n- [ ] Exportación y eliminación según reglas documentadas.\n- [ ] Caché, colas y permisos revisados.\n\n## Dependencias\nCM-008, CM-010, CM-019, CM-024\n\n## Evidencia y QA\n- [ ] Adjuntar pruebas pertinentes y captura real si aplica UI.\n- [ ] Actualizar documentación y enlazar PR.\n\n> Referencia interna: CM-026. Los IDs CM no son números de issue de GitHub.\n"
+  },
+  {
+    "id": "CM-027",
+    "title": "[CM-027] Probar modo offline y flujos personales",
+    "milestone": "2.0 Tu mundo",
+    "stage": 2,
+    "labels": [
+      "type:tech",
+      "priority:P0",
+      "area:qa",
+      "area:mobile",
+      "area:api"
+    ],
+    "dependencies": [
+      "CM-018",
+      "CM-019",
+      "CM-020",
+      "CM-021",
+      "CM-022",
+      "CM-023",
+      "CM-025",
+      "CM-026"
+    ],
+    "body": "## Objetivo\nValidar la salida de 2.0.\n\n## Alcance\nProbar modo offline y flujos personales. Implementar conforme a la Wiki y el manual de marca cuando corresponda.\n\n## Criterios de aceptación\n- [ ] Modo avión, reinicio, red intermitente y dos dispositivos probados.\n- [ ] Sin duplicados y sin fuga entre cuentas.\n- [ ] Evidencia de diario, aportes y moderación.\n\n## Dependencias\nCM-018, CM-019, CM-020, CM-021, CM-022, CM-023, CM-025, CM-026\n\n## Evidencia y QA\n- [ ] Adjuntar pruebas pertinentes y captura real si aplica UI.\n- [ ] Actualizar documentación y enlazar PR.\n\n> Referencia interna: CM-027. Los IDs CM no son números de issue de GitHub.\n"
+  },
+  {
+    "id": "CM-028",
+    "title": "[CM-028] Crear conexiones de amistad, bloqueo y denuncia",
+    "milestone": "3.0 Comunidad",
+    "stage": 3,
+    "labels": [
+      "type:feature",
+      "priority:P1",
+      "area:api",
+      "area:mobile",
+      "area:web",
+      "area:security"
+    ],
+    "dependencies": [
+      "CM-010",
+      "CM-024",
+      "CM-025",
+      "CM-026"
+    ],
+    "body": "## Objetivo\nPermitir contactos seguros.\n\n## Alcance\nCrear conexiones de amistad, bloqueo y denuncia. Implementar conforme a la Wiki y el manual de marca cuando corresponda.\n\n## Criterios de aceptación\n- [ ] Invitar, aceptar y eliminar conexión.\n- [ ] Bloqueo impide interacción según reglas.\n- [ ] Perfiles privados y menores respetados.\n\n## Dependencias\nCM-010, CM-024, CM-025, CM-026\n\n## Evidencia y QA\n- [ ] Adjuntar pruebas pertinentes y captura real si aplica UI.\n- [ ] Actualizar documentación y enlazar PR.\n\n> Referencia interna: CM-028. Los IDs CM no son números de issue de GitHub.\n"
+  },
+  {
+    "id": "CM-029",
+    "title": "[CM-029] Implementar encuentros e invitaciones",
+    "milestone": "3.0 Comunidad",
+    "stage": 3,
+    "labels": [
+      "type:feature",
+      "priority:P1",
+      "area:api",
+      "area:mobile",
+      "area:web"
+    ],
+    "dependencies": [
+      "CM-028",
+      "CM-011"
+    ],
+    "body": "## Objetivo\nPlanificar visita con amigos.\n\n## Alcance\nImplementar encuentros e invitaciones. Implementar conforme a la Wiki y el manual de marca cuando corresponda.\n\n## Criterios de aceptación\n- [ ] Crear evento y asignar participantes.\n- [ ] Invitado puede aceptar o rechazar.\n- [ ] Solo participantes autorizados leen detalles.\n\n## Dependencias\nCM-028, CM-011\n\n## Evidencia y QA\n- [ ] Adjuntar pruebas pertinentes y captura real si aplica UI.\n- [ ] Actualizar documentación y enlazar PR.\n\n> Referencia interna: CM-029. Los IDs CM no son números de issue de GitHub.\n"
+  },
+  {
+    "id": "CM-030",
+    "title": "[CM-030] Implementar votación de cafeterías para planes",
+    "milestone": "3.0 Comunidad",
+    "stage": 3,
+    "labels": [
+      "type:feature",
+      "priority:P1",
+      "area:api",
+      "area:mobile",
+      "area:web"
+    ],
+    "dependencies": [
+      "CM-029",
+      "CM-011"
+    ],
+    "body": "## Objetivo\nElegir destino del grupo.\n\n## Alcance\nImplementar votación de cafeterías para planes. Implementar conforme a la Wiki y el manual de marca cuando corresponda.\n\n## Criterios de aceptación\n- [ ] Una elección válida por participante según reglas.\n- [ ] Cambios auditables y resultado reproducible.\n- [ ] Cerrar votación restringido al rol autorizado.\n\n## Dependencias\nCM-029, CM-011\n\n## Evidencia y QA\n- [ ] Adjuntar pruebas pertinentes y captura real si aplica UI.\n- [ ] Actualizar documentación y enlazar PR.\n\n> Referencia interna: CM-030. Los IDs CM no son números de issue de GitHub.\n"
+  },
+  {
+    "id": "CM-031",
+    "title": "[CM-031] Crear rutas cafeteras compartidas y agenda",
+    "milestone": "3.0 Comunidad",
+    "stage": 3,
+    "labels": [
+      "type:feature",
+      "priority:P1",
+      "area:mobile",
+      "area:web",
+      "area:api"
+    ],
+    "dependencies": [
+      "CM-014",
+      "CM-029",
+      "CM-030"
+    ],
+    "body": "## Objetivo\nOrganizar paradas y fechas.\n\n## Alcance\nCrear rutas cafeteras compartidas y agenda. Implementar conforme a la Wiki y el manual de marca cuando corresponda.\n\n## Criterios de aceptación\n- [ ] Paradas ordenables y fecha/hora local.\n- [ ] Permisos de compartir y revoque.\n- [ ] No inventar tiempos ni disponibilidad.\n\n## Dependencias\nCM-014, CM-029, CM-030\n\n## Evidencia y QA\n- [ ] Adjuntar pruebas pertinentes y captura real si aplica UI.\n- [ ] Actualizar documentación y enlazar PR.\n\n> Referencia interna: CM-031. Los IDs CM no son números de issue de GitHub.\n"
+  },
+  {
+    "id": "CM-032",
+    "title": "[CM-032] Implementar logros, insignias y progreso",
+    "milestone": "3.0 Comunidad",
+    "stage": 3,
+    "labels": [
+      "type:feature",
+      "priority:P1",
+      "area:api",
+      "area:data",
+      "area:mobile",
+      "area:design"
+    ],
+    "dependencies": [
+      "CM-021",
+      "CM-024"
+    ],
+    "body": "## Objetivo\nAplicar sistema de medallas aprobado.\n\n## Alcance\nImplementar logros, insignias y progreso. Implementar conforme a la Wiki y el manual de marca cuando corresponda.\n\n## Criterios de aceptación\n- [ ] Reglas versionadas y cálculo de servidor.\n- [ ] No duplicar desbloqueo.\n- [ ] Vista detalle y exportación respetan privacidad.\n\n## Dependencias\nCM-021, CM-024\n\n## Evidencia y QA\n- [ ] Adjuntar pruebas pertinentes y captura real si aplica UI.\n- [ ] Actualizar documentación y enlazar PR.\n\n> Referencia interna: CM-032. Los IDs CM no son números de issue de GitHub.\n"
+  },
+  {
+    "id": "CM-033",
+    "title": "[CM-033] Configurar notificaciones y preferencias",
+    "milestone": "3.0 Comunidad",
+    "stage": 3,
+    "labels": [
+      "type:feature",
+      "priority:P2",
+      "area:mobile",
+      "area:web",
+      "area:api"
+    ],
+    "dependencies": [
+      "CM-004",
+      "CM-010",
+      "CM-029",
+      "CM-032"
+    ],
+    "body": "## Objetivo\nNotificar planes, respuestas y logros.\n\n## Alcance\nConfigurar notificaciones y preferencias. Implementar conforme a la Wiki y el manual de marca cuando corresponda.\n\n## Criterios de aceptación\n- [ ] Permiso opt-in, desactivación y preferencias.\n- [ ] Notificación no revela datos privados.\n- [ ] Fallo de entrega no altera estado del dominio.\n\n## Dependencias\nCM-004, CM-010, CM-029, CM-032\n\n## Evidencia y QA\n- [ ] Adjuntar pruebas pertinentes y captura real si aplica UI.\n- [ ] Actualizar documentación y enlazar PR.\n\n> Referencia interna: CM-033. Los IDs CM no son números de issue de GitHub.\n"
+  },
+  {
+    "id": "CM-034",
+    "title": "[CM-034] Validar flujos comunitarios y logros",
+    "milestone": "3.0 Comunidad",
+    "stage": 3,
+    "labels": [
+      "type:tech",
+      "priority:P0",
+      "area:qa",
+      "area:security"
+    ],
+    "dependencies": [
+      "CM-028",
+      "CM-029",
+      "CM-030",
+      "CM-031",
+      "CM-032",
+      "CM-033"
+    ],
+    "body": "## Objetivo\nPruebas de salida de 3.0.\n\n## Alcance\nValidar flujos comunitarios y logros. Implementar conforme a la Wiki y el manual de marca cuando corresponda.\n\n## Criterios de aceptación\n- [ ] Plan compartido y voto verificados.\n- [ ] Bloqueo y acceso indebido rechazados.\n- [ ] Medalla exportable sin información privada.\n\n## Dependencias\nCM-028, CM-029, CM-030, CM-031, CM-032, CM-033\n\n## Evidencia y QA\n- [ ] Adjuntar pruebas pertinentes y captura real si aplica UI.\n- [ ] Actualizar documentación y enlazar PR.\n\n> Referencia interna: CM-034. Los IDs CM no son números de issue de GitHub.\n"
+  },
+  {
+    "id": "CM-035",
+    "title": "[CM-035] Crear comparador de cafeterías y presupuesto",
+    "milestone": "4.0 Hecho para ti",
+    "stage": 4,
+    "labels": [
+      "type:feature",
+      "priority:P1",
+      "area:mobile",
+      "area:web",
+      "area:api"
+    ],
+    "dependencies": [
+      "CM-011",
+      "CM-013"
+    ],
+    "body": "## Objetivo\nDecidir según características y montos CLP.\n\n## Alcance\nCrear comparador de cafeterías y presupuesto. Implementar conforme a la Wiki y el manual de marca cuando corresponda.\n\n## Criterios de aceptación\n- [ ] Comparación alinea atributos disponibles.\n- [ ] Precio o dato faltante se indica.\n- [ ] Presupuesto personal editable.\n\n## Dependencias\nCM-011, CM-013\n\n## Evidencia y QA\n- [ ] Adjuntar pruebas pertinentes y captura real si aplica UI.\n- [ ] Actualizar documentación y enlazar PR.\n\n> Referencia interna: CM-035. Los IDs CM no son números de issue de GitHub.\n"
+  },
+  {
+    "id": "CM-036",
+    "title": "[CM-036] Implementar recomendaciones explicables y Sorpréndeme",
+    "milestone": "4.0 Hecho para ti",
+    "stage": 4,
+    "labels": [
+      "type:feature",
+      "priority:P1",
+      "area:api",
+      "area:mobile",
+      "area:web"
+    ],
+    "dependencies": [
+      "CM-015",
+      "CM-013"
+    ],
+    "body": "## Objetivo\nSugerir lugares por preferencias explícitas.\n\n## Alcance\nImplementar recomendaciones explicables y Sorpréndeme. Implementar conforme a la Wiki y el manual de marca cuando corresponda.\n\n## Criterios de aceptación\n- [ ] Explicar motivos de sugerencia.\n- [ ] Permitir desactivar personalización.\n- [ ] No presentar anuncios como puntuación orgánica.\n\n## Dependencias\nCM-015, CM-013\n\n## Evidencia y QA\n- [ ] Adjuntar pruebas pertinentes y captura real si aplica UI.\n- [ ] Actualizar documentación y enlazar PR.\n\n> Referencia interna: CM-036. Los IDs CM no son números de issue de GitHub.\n"
+  },
+  {
+    "id": "CM-037",
+    "title": "[CM-037] Crear pasaporte cafetero y resumen anual",
+    "milestone": "4.0 Hecho para ti",
+    "stage": 4,
+    "labels": [
+      "type:feature",
+      "priority:P2",
+      "area:mobile",
+      "area:web",
+      "area:api",
+      "area:design"
+    ],
+    "dependencies": [
+      "CM-021",
+      "CM-032"
+    ],
+    "body": "## Objetivo\nMostrar recorrido cafetero propio.\n\n## Alcance\nCrear pasaporte cafetero y resumen anual. Implementar conforme a la Wiki y el manual de marca cuando corresponda.\n\n## Criterios de aceptación\n- [ ] Resumen usa visitas reales autorizadas.\n- [ ] Pasaporte y logros muestran progreso coherente.\n- [ ] Exportación opcional y sin datos privados por defecto.\n\n## Dependencias\nCM-021, CM-032\n\n## Evidencia y QA\n- [ ] Adjuntar pruebas pertinentes y captura real si aplica UI.\n- [ ] Actualizar documentación y enlazar PR.\n\n> Referencia interna: CM-037. Los IDs CM no son números de issue de GitHub.\n"
+  },
+  {
+    "id": "CM-038",
+    "title": "[CM-038] Validar transparencia y personalización",
+    "milestone": "4.0 Hecho para ti",
+    "stage": 4,
+    "labels": [
+      "type:tech",
+      "priority:P0",
+      "area:qa",
+      "area:security"
+    ],
+    "dependencies": [
+      "CM-035",
+      "CM-036",
+      "CM-037"
+    ],
+    "body": "## Objetivo\nProbar salida 4.0.\n\n## Alcance\nValidar transparencia y personalización. Implementar conforme a la Wiki y el manual de marca cuando corresponda.\n\n## Criterios de aceptación\n- [ ] Preferencias se revocan y personalización se desactiva.\n- [ ] Comparaciones sin datos no inventan valores.\n- [ ] Resumen reproducible y privacidad verificada.\n\n## Dependencias\nCM-035, CM-036, CM-037\n\n## Evidencia y QA\n- [ ] Adjuntar pruebas pertinentes y captura real si aplica UI.\n- [ ] Actualizar documentación y enlazar PR.\n\n> Referencia interna: CM-038. Los IDs CM no son números de issue de GitHub.\n"
+  },
+  {
+    "id": "CM-039",
+    "title": "[CM-039] Implementar reclamo y verificación de titularidad",
+    "milestone": "5.0 Negocios",
+    "stage": 5,
+    "labels": [
+      "type:feature",
+      "priority:P0",
+      "area:api",
+      "area:web",
+      "area:security"
+    ],
+    "dependencies": [
+      "CM-025",
+      "CM-026"
+    ],
+    "body": "## Objetivo\nPermitir acceso de negocios mediante verificación.\n\n## Alcance\nImplementar reclamo y verificación de titularidad. Implementar conforme a la Wiki y el manual de marca cuando corresponda.\n\n## Criterios de aceptación\n- [ ] Solicitud, evidencia y decisión auditadas.\n- [ ] Sin verificación no se otorgan permisos.\n- [ ] Acceso limitado a cafeterías asignadas.\n\n## Dependencias\nCM-025, CM-026\n\n## Evidencia y QA\n- [ ] Adjuntar pruebas pertinentes y captura real si aplica UI.\n- [ ] Actualizar documentación y enlazar PR.\n\n> Referencia interna: CM-039. Los IDs CM no son números de issue de GitHub.\n"
+  },
+  {
+    "id": "CM-040",
+    "title": "[CM-040] Crear panel de cafeterías verificadas",
+    "milestone": "5.0 Negocios",
+    "stage": 5,
+    "labels": [
+      "type:feature",
+      "priority:P1",
+      "area:web",
+      "area:api"
+    ],
+    "dependencies": [
+      "CM-039",
+      "CM-011"
+    ],
+    "body": "## Objetivo\nPermitir gestión autorizada de ficha y servicios.\n\n## Alcance\nCrear panel de cafeterías verificadas. Implementar conforme a la Wiki y el manual de marca cuando corresponda.\n\n## Criterios de aceptación\n- [ ] Propietario edita solo sus locales.\n- [ ] Cambios y estados auditables.\n- [ ] Administrador puede revocar acceso.\n\n## Dependencias\nCM-039, CM-011\n\n## Evidencia y QA\n- [ ] Adjuntar pruebas pertinentes y captura real si aplica UI.\n- [ ] Actualizar documentación y enlazar PR.\n\n> Referencia interna: CM-040. Los IDs CM no son números de issue de GitHub.\n"
+  },
+  {
+    "id": "CM-041",
+    "title": "[CM-041] Implementar reservas y cancelaciones",
+    "milestone": "5.0 Negocios",
+    "stage": 5,
+    "labels": [
+      "type:feature",
+      "priority:P1",
+      "area:api",
+      "area:mobile",
+      "area:web"
+    ],
+    "dependencies": [
+      "CM-039",
+      "CM-040",
+      "CM-033"
+    ],
+    "body": "## Objetivo\nGestionar solicitudes y confirmación reales.\n\n## Alcance\nImplementar reservas y cancelaciones. Implementar conforme a la Wiki y el manual de marca cuando corresponda.\n\n## Criterios de aceptación\n- [ ] Solicitud, aceptación/rechazo y cancelación diferenciados.\n- [ ] Confirmación solo por negocio autorizado.\n- [ ] Disponibilidad y condiciones revisadas.\n\n## Dependencias\nCM-039, CM-040, CM-033\n\n## Evidencia y QA\n- [ ] Adjuntar pruebas pertinentes y captura real si aplica UI.\n- [ ] Actualizar documentación y enlazar PR.\n\n> Referencia interna: CM-041. Los IDs CM no son números de issue de GitHub.\n"
+  },
+  {
+    "id": "CM-042",
+    "title": "[CM-042] Crear promociones, eventos y analítica agregada",
+    "milestone": "5.0 Negocios",
+    "stage": 5,
+    "labels": [
+      "type:feature",
+      "priority:P2",
+      "area:api",
+      "area:web",
+      "area:mobile"
+    ],
+    "dependencies": [
+      "CM-039",
+      "CM-040"
+    ],
+    "body": "## Objetivo\nPublicar eventos y beneficios con transparencia.\n\n## Alcance\nCrear promociones, eventos y analítica agregada. Implementar conforme a la Wiki y el manual de marca cuando corresponda.\n\n## Criterios de aceptación\n- [ ] Promoción identificada y moderada.\n- [ ] Eventos con fuente y vencimiento.\n- [ ] Métricas agregadas sin perfiles individuales.\n\n## Dependencias\nCM-039, CM-040\n\n## Evidencia y QA\n- [ ] Adjuntar pruebas pertinentes y captura real si aplica UI.\n- [ ] Actualizar documentación y enlazar PR.\n\n> Referencia interna: CM-042. Los IDs CM no son números de issue de GitHub.\n"
+  },
+  {
+    "id": "CM-043",
+    "title": "[CM-043] Validar operación de negocios y lanzamiento",
+    "milestone": "5.0 Negocios",
+    "stage": 5,
+    "labels": [
+      "type:tech",
+      "priority:P0",
+      "area:qa",
+      "area:security",
+      "area:infra"
+    ],
+    "dependencies": [
+      "CM-039",
+      "CM-040",
+      "CM-041",
+      "CM-042"
+    ],
+    "body": "## Objetivo\nPruebas de salida 5.0 y readiness de publicación.\n\n## Alcance\nValidar operación de negocios y lanzamiento. Implementar conforme a la Wiki y el manual de marca cuando corresponda.\n\n## Criterios de aceptación\n- [ ] Flujo de titularidad y reserva probado.\n- [ ] Revisión de políticas, proveedores y backup completada.\n- [ ] Aprobación explícita antes de producción.\n\n## Dependencias\nCM-039, CM-040, CM-041, CM-042\n\n## Evidencia y QA\n- [ ] Adjuntar pruebas pertinentes y captura real si aplica UI.\n- [ ] Actualizar documentación y enlazar PR.\n\n> Referencia interna: CM-043. Los IDs CM no son números de issue de GitHub.\n"
+  }
+]

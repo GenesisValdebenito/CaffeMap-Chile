@@ -1,0 +1,26 @@
+name: Inicializar backlog CaffeMap
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/bootstrap-backlog.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: caffemap-backlog-bootstrap
+  cancel-in-progress: false
+jobs:
+  bootstrap:
+    if: github.repository == 'GenesisValdebenito/CaffeMap-Chile' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Crear labels, milestones e issues faltantes
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/bootstrap_backlog.py
